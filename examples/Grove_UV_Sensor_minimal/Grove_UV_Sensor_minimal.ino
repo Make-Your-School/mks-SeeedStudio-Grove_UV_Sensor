@@ -25,7 +25,8 @@ void setup() {
 }
 
 void loop() {
-    // messe oft und addiere die Werte
+    // messe oft und addiere die Werte.
+    // analogRead liefert einen Wert von 0 bis 1023
     long summe = 0;
     for (int i = 0; i < anzahlMessungen; i++) {
         summe = summe + analogRead(sensorPin);
