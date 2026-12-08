@@ -39,11 +39,12 @@ void loop() {
     // rechne die Spannung in den UV-Index um
     float uvIndex = 307 * spannung / 200;
 
-    Serial.print("Sensor: ");
+    // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+    Serial.print("Sensor:");
     Serial.print(mittelwert);
-    Serial.print(" → Spannung: ");
+    Serial.print(",Spannung_V:");
     Serial.print(spannung);
-    Serial.print(" V → UV-Index: ");
+    Serial.print(",UV-Index:");
     Serial.println(uvIndex);
     delay(20);
 }
