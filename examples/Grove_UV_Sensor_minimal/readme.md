@@ -8,5 +8,5 @@ Der Sensor schätzt den UV-Index.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort erscheint der berechnete UV-Index (etwa alle 2s)
