@@ -1,13 +1,15 @@
 // minimal Beispiel um den UV-Index zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
 
-// modified by Victor
-// to calculate UV index directly
+// Formel zur Berechnung des UV-Index:
+// https://wiki.seeedstudio.com/Grove-UV_Sensor/
 
 // Analog Pin, an dem der Sensor angeschlossen ist
 const int sensorPin = A0;
 // so viele Messungen werden für den Mittelwert verwendet
 const int anzahlMessungen = 1024;
+// Spannung, die dem höchsten Messwert (1023) entspricht
+const float referenzSpannung = 5.0;
 
 void setup() {
     delay(500);
@@ -31,12 +33,16 @@ void loop() {
     }
     // berechne den Mittelwert
     long mittelwert = summe / anzahlMessungen;
-    // rechne den Wert in den UV-Index um (Formel laut Schaltplan des Sensors)
-    float uvIndex = (mittelwert * 1000 / 4.3 - 83) / 21;
+    // rechne den Messwert in die Spannung am Sensor um
+    float spannung = mittelwert * referenzSpannung / 1023;
+    // rechne die Spannung in den UV-Index um
+    float uvIndex = 307 * spannung / 200;
 
     Serial.print("Sensor: ");
     Serial.print(mittelwert);
-    Serial.print(" → UV-Index: ");
+    Serial.print(" → Spannung: ");
+    Serial.print(spannung);
+    Serial.print(" V → UV-Index: ");
     Serial.println(uvIndex);
     delay(20);
 }
