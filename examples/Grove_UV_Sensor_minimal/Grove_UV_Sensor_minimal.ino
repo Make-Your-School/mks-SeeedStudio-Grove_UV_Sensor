@@ -1,3 +1,5 @@
+// minimal Beispiel um den UV-Index zu messen.
+// für eine Anleitung schaue in die readme.md Datei.
 
 // modified by Victor
 // to calculate UV index directly
