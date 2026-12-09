@@ -21,7 +21,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_UV_Sensor_minimal.ino");
+    Serial.println("UV_Lichtsensor-minimal.ino");
 }
 
 void loop() {
