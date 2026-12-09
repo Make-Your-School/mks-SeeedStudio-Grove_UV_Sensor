@@ -1,5 +1,6 @@
 // minimal Beispiel um den UV-Index zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_UV_Sensor
 
 // Formel zur Berechnung des UV-Index:
 // https://wiki.seeedstudio.com/Grove-UV_Sensor/
